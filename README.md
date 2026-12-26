@@ -2,7 +2,7 @@
 
 # Azael Reyes Martel
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=20&duration=2800&pause=1200&color=B5471B&center=true&vCenter=true&width=560&lines=Sistemas+%2B+Desarrollo+web+%2B+IA%2FBig+Data;ASIR+%2B+DAW+en+Gran+Canaria;Busco+junior+o+pr%C3%A1cticas+compatibles+con+clases;Aprendiendo+haciendo%2C+sin+humo)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=20&duration=2800&pause=1200&color=B5471B&center=true&vCenter=true&width=560&lines=Sistemas+%2B+Desarrollo+web+%2B+IA%2FBig+Data;ASIR+%2B+DAW+en+Gran+Canaria;Busco+oportunidad+junior+o+pr%C3%A1cticas+compatibles+con+clases;Aprendiendo+haciendo%2C+sin+humo)](https://git.io/typing-svg)
 
 </div>
 
