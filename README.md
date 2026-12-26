@@ -11,9 +11,9 @@
 ### Sobre mí
 
 Técnico ASIR + DAW, especializándome en IA y Big Data.
-Uno sistemas, desarrollo web e IA/Big Data: me gusta entender la app y también dónde corre.
+Uno sistemas, desarrollo web e IA/Big Data: me gusta entender cómo están construidas por dentro las apps y también dónde y cómo se ejecutan y se comportan.
 
-Busco oportunidad junior o prácticas compatibles con mis clases de tarde, en Gran Canaria, remoto o híbrido.
+Busco oportunidad junior o prácticas compatibles con mis clases de tarde (que finalizan en Mayo-Junio), en Gran Canaria, remoto o híbrido.
 
 ### Stack que he trabajado
 
