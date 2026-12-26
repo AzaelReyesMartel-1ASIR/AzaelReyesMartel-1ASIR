@@ -37,7 +37,7 @@ App local de hábitos sin cuenta ni internet. En uso diario; enseñándola poco 
 ### GitHub en números
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AzaelReyesMartel-1ASIR&show_icons=true&theme=transparent&hide_border=true" alt="Estadísticas de GitHub de Azael" />
+<img src="https://streak-stats.demolab.com?user=AzaelReyesMartel-1ASIR&theme=transparent&hide_border=true" alt="Racha de contribuciones de Azael en GitHub" />
 </div>
 
 ### Contacto
