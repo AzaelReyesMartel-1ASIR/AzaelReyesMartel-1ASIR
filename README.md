@@ -2,7 +2,7 @@
 
 # Azael Reyes Martel
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=20&duration=2800&pause=1200&color=B5471B&center=true&vCenter=true&width=520&lines=Desarrollador+backend+%26+SysAdmin;Laravel+%C2%B7+Docker+%C2%B7+PostgreSQL;Aprendiendo+Java+desde+fundamentos;Gran+Canaria+%C2%B7+Disponible+en+remoto)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=20&duration=2800&pause=1200&color=B5471B&center=true&vCenter=true&width=560&lines=Sistemas+%2B+Desarrollo+web+%2B+IA%2FBig+Data;ASIR+%2B+DAW+en+Gran+Canaria;Busco+junior+o+pr%C3%A1cticas+compatibles+con+clases;Aprendiendo+haciendo%2C+sin+humo)](https://git.io/typing-svg)
 
 </div>
 
@@ -10,44 +10,35 @@
 
 ### Sobre mí
 
-Técnico en Desarrollo de Aplicaciones Web y Administrador de Sistemas
-Informáticos en Red. Trabajo en el cruce entre backend y sistemas: escribo
-la aplicación y también sé desplegarla, monitorizarla y mantenerla en
-producción.
+Técnico ASIR + DAW, especializándome en IA y Big Data.
+Uno sistemas, desarrollo web e IA/Big Data: me gusta entender la app y también dónde corre.
 
-Perfil dual DAW + ASIR — no es "elegir uno", es entender el ciclo completo:
-del código a la infraestructura donde corre.
+Busco oportunidad junior o prácticas compatibles con mis clases de tarde, en Gran Canaria, remoto o híbrido.
 
-### Stack en producción
+### Stack que he trabajado
 
-Lo que ya he usado en proyectos reales y puedo defender en una entrevista.
-
-![PHP](https://skillicons.dev/icons?i=php) ![Laravel](https://skillicons.dev/icons?i=laravel) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Docker](https://skillicons.dev/icons?i=docker) ![Nginx](https://skillicons.dev/icons?i=nginx) ![Linux](https://skillicons.dev/icons?i=linux) ![Astro](https://skillicons.dev/icons?i=astro) ![React](https://skillicons.dev/icons?i=react) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github)
+![PHP](https://skillicons.dev/icons?i=php) ![Laravel](https://skillicons.dev/icons?i=laravel) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Docker](https://skillicons.dev/icons?i=docker) ![Linux](https://skillicons.dev/icons?i=linux) ![Astro](https://skillicons.dev/icons?i=astro) ![TypeScript](https://skillicons.dev/icons?i=ts) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Cloudflare](https://skillicons.dev/icons?i=cloudflare)
 
 ### En qué estoy ahora
 
-Reforzando fundamentos de Java desde cero (arrays, POO, próximamente Spring
-Boot) para poder entrar en desarrollo backend "serio" — sin prisa, sin
-saltarme pasos.
-
-![Java](https://skillicons.dev/icons?i=java)
+Construyendo proyectos enseñables y aprendiendo arquitectura web completa: API, base de datos, caché, contenedores, monitorización y seguridad.
 
 ### Proyectos
 
-**[Lotusblack E-commerce](https://github.com/ItsBreo/tienda-magic)**
-E-commerce fullstack con arquitectura de producción real — Laravel, React,
-Docker, PostgreSQL, desplegado en AWS EC2.
+**[Portfolio personal](https://github.com/AzaelReyesMartel-1ASIR/portfolio-web)**  
+Astro + TypeScript + Tailwind. Mi carta de presentación honesta.
 
-**[Repo privado]** **[Zero-Trust Edge API](https://github.com/AzaelReyesMartel-1ASIR)**
-API Gateway serverless en el edge, autenticación JWT efímera, políticas WAF
-y mitigación de inyección SQL por diseño. Cloudflare Workers + Hono.js.
+**[Plataforma de cartas Magic](https://github.com/ItsBreo/tienda-magic)**  
+Proyecto final de DAW con carrito/stock, chat en tiempo real, Stripe y Docker.
 
-**[OpenBio & WaaS Console](https://github.com/AzaelReyesMartel-1ASIR/dashboard-waas)**
-Plataforma link-in-bio con panel de administración, drag & drop nativo y
-notificaciones en tiempo real. React 19 + Zustand.
+**AZA Personal**  
+App local de hábitos sin cuenta ni internet. En uso diario; enseñándola poco a poco.
 
-**[Portfolio personal](https://github.com/AzaelReyesMartel-1ASIR/portfolio-web)**
-Este mismo portfolio — Astro + TypeScript + Tailwind.
+### GitHub en números
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=AzaelReyesMartel-1ASIR&show_icons=true&theme=transparent&hide_border=true" alt="Estadísticas de GitHub de Azael" />
+</div>
 
 ### Contacto
 
@@ -58,5 +49,5 @@ Este mismo portfolio — Astro + TypeScript + Tailwind.
 ---
 
 <div align="center">
-<sub>Las Palmas de Gran Canaria, España</sub>
+<sub>Vecindario, Gran Canaria</sub>
 </div>
